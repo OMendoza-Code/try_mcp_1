@@ -1,0 +1,25 @@
+# Dependencies
+node_modules/
+*.zip
+
+# Environment files
+.env
+.env.local
+
+# Build outputs
+ui/build/
+ui/dist/
+
+# Terraform
+terraform/.terraform/
+terraform/.terraform.lock.hcl
+terraform/terraform.tfstate*
+terraform/lambda_function.zip
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
